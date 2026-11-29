@@ -6,6 +6,9 @@ Check a numeric setting against inclusive bounds and explain the violation. This
 
 Treating zero as an absent setting silently restores older values. Carry a presence flag and the identity of the winning layer. [Python, configuration defaults and overrides](https://docs.python.org/3/library/configparser.html)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-valuebounds](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-valuebounds.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-valuebounds)
+
 ## Install and run
 
 Install [Blyx 0.2.1](https://www.blyx-lang.space/download) with a Rust toolchain and host linker for native builds.
